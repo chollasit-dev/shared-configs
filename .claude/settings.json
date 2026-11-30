@@ -51,7 +51,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash -c '. \"$HOME/scripts/rc/utils.bash\" && notify-ai-hook input Claude \"Question waiting\"' 2>/dev/null || true",
+            "command": "bash -c '. \"$HOME/shared-configs/scripts/utils/ai.bash\" && notify-ai-hook input Claude \"Question waiting\"' 2>/dev/null || true",
             "async": true
           }
         ]
@@ -87,7 +87,7 @@
           },
           {
             "type": "command",
-            "command": "bash -c '. \"$HOME/scripts/rc/utils.bash\" && notify-ai-hook done Claude' 2>/dev/null || true",
+            "command": "bash -c '. \"$HOME/shared-configs/scripts/utils/ai.bash\" && notify-ai-hook done Claude' 2>/dev/null || true",
             "async": true
           }
         ]
