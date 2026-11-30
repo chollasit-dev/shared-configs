@@ -71,3 +71,39 @@ notify-ai-hook() {
 
   notify-ai "$type" "$harness" "${fields[0]-}" "${fields[1]:-$fallback}" ''
 }
+
+check-ai-current-context() {
+  local session_id=${1:-${CODEX_THREAD_ID:-}} remaining
+  local sessions=${CODEX_HOME:-$HOME/.codex}/sessions
+
+  [[ -n $session_id ]] || return 1
+
+  remaining=$(fd --type f --hidden --no-ignore --extension jsonl --fixed-strings \
+    "$session_id" "$sessions" --exec-batch jq -Rne '
+      [inputs | fromjson? | select(.type == "event_msg" and .payload.type == "token_count")
+        | select((.payload.info.model_context_window | type) == "number"
+            and (.payload.info.last_token_usage.total_tokens | type) == "number")]
+      | max_by(.timestamp).payload.info // empty
+      | .model_context_window as $window
+      | 12000 as $baseline
+      | if $window <= $baseline then 0 else
+          ([$window - ([.last_token_usage.total_tokens, $baseline] | max), 0] | max)
+          * 100 / ($window - $baseline) | round
+        end
+    ') || return 1
+  [[ -n $remaining ]] || return 1
+
+  printf '%s\n' "$remaining"
+}
+
+# Codex sends Stop event JSON on stdin
+check-ai-current-context-hook() {
+  local session_id remaining
+
+  session_id=$(jq -er 'select(.stop_hook_active != true) | .session_id | strings | select(length > 0)') || return 0
+  remaining=$(check-ai-current-context "$session_id") || return 0
+  ((remaining < 20)) || return 0
+
+  jq -cn --arg reason "Remaining context is $remaining%. If work remains, follow the Codex session handoff instructions in AGENTS.md. If work is complete, finish normally." \
+    '{decision: "block", $reason}'
+}

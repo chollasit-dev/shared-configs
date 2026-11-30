@@ -60,6 +60,15 @@
             "type": "command"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "command": "bash -c '. \"$HOME/shared-configs/scripts/utils/ai.bash\" && check-ai-current-context-hook'",
+            "timeout": 5,
+            "type": "command"
+          }
+        ]
       }
     ],
     "SubagentStart": [
