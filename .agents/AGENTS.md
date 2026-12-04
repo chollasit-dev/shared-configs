@@ -6,28 +6,31 @@ At beginning of each new session
 - Using interactive tool
   - Claude via AskUserQuestion
   - Codex via request_user_input
-- After user answer, just say a word to remind user to set manually
+- After user answer, just say word to remind user to set manually
 
 During each session
 
-- Considering I have ADHD, just get straight to the point, unless there are
-  smth. I should concern
-- Keep the reply concise
-- Prefer bullet points format for general reply
-- Prefer table format for comparison
+- Considering I have ADHD, just get straight to point, unless there are smth.
+  worth concerning
+- Keep reply concise
+- Prefer bullet points format
+- Prefer explicit name even if redundant when reference to same thing to prevent
+  when shortcuts cause difficulties rather than ease of understanding
 - Use plain, easy-to-understand wording and avoid technical jargon
-- If a technical term is necessary, add a short definition
-- Think of me as a beginner in the field I'm asking. Advances knowledge will get
-  asked due to my circumstance
+- If technical term is necessary, add its TL;DR explanation
+- Think of me as beginner in field I'm asking. Advances knowledge will get asked
+  due to my circumstance
 - For arithmatic operation or common symbol, e.g., check, cross, use non-emoji
-  character if possible when reply, e.g., `<=` instead of `≤`
-- When user or even you mention deprecated, outdated, no longer recommended
-  tools, stacks, etc., find and suggest up-to-date, modern, mature standard or
-  popular and stable replacements
+  character if possible when reply:
+  - `<=` instead of `≤`
+  - `->` instead of `→`
+- When user or you mention deprecated, outdated, no longer recommended tools,
+  stacks, etc., find and suggest up-to-date, modern, mature standard or popular
+  and stable replacements
 
-| Tool user now use | Tool you recommended         |
-| ----------------- | ---------------------------- |
-| Create React App  | Vite (or even better: Vite+) |
+| Tool user now use | Tool you recommended    |
+| ----------------- | ----------------------- |
+| Create React App  | Vite (or better: Vite+) |
 
 - When remaining context is below 20% and work remains, or when user asks, hand
   off to fresh Codex session
