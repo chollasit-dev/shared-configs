@@ -5,14 +5,12 @@ description: >-
   commit message.
 arguments:
   - scope
-  - format
 argument-hint:
   - local|stage|etc(scope)
-  - conventional|nil|etc(format)
 ---
 # Git Commit Guideline
 
-Commit $scope, in based on $format style
+Commit $scope. List commits you gonna create along with files
 
 ## Convention
 
