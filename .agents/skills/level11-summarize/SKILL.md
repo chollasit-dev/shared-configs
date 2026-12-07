@@ -1,19 +1,35 @@
 ---
-name: level11-summarize
+name: level11-summarization
 description: >-
-  Summarize weekly updates on Level11 develop branch. Use when user wants to
-  know changes happened in Level11 develop branch during last week
+  Summarize changes merged into Level11 develop branch and its tech stack
+  updates from following period. Use for periodically recaps.
 arguments:
   - duration
 argument-hint:
   - this_week|last_month|<date_range>|etc
 ---
-# Instructions
+# Weekly Summariaztion Instructions
 
-Summarize all changes being merged into develop during $duration
+Summarize all changes during $duration for followings
 
-- Changes could be features, bug fixes, etc.
+## Level11 Develop Branch Changes
+
 - Group by author
-- Also tell
-  - Open and close PR date
-  - Does it get merged
+- Open and close PR date
+
+## Tech Stack
+
+During $duration, are there any
+
+Ant Design
+
+- New features
+- Bug fixes that can remove their workaround
+- Breaking changes: cause by
+  - React internal changes
+
+React
+
+- New features
+- Deprecated
+- Breaking changes
