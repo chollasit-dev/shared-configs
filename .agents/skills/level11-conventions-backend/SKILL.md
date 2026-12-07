@@ -1,5 +1,5 @@
 ---
-name: level11-convention-backend
+name: level11-conventions-backend
 description: >-
   Conventions for Level11 backend codebase. Use when working with Level11
   backend codebase.

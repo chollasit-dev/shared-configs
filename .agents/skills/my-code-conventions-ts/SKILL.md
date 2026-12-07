@@ -1,10 +1,11 @@
 ---
-name: my-code-style-ts
-description: Prefer TypeScript code style. Use when working on TypeScript codebase.
+name: my-code-conventions-ts
+description: Prefer TypeScript code conventions. Use when working on TypeScript codebase.
 ---
-# My TypeScript Coding Style
+# TypeScript Coding conventions
 
-Read and follow /my-code-style first
+Read and follow
+[Coding Conventions](../my-code-conventions/SKILL.md) first
 
 ## Rules
 

@@ -1,8 +1,8 @@
 ---
-name: my-code-style
-description: Prefer code style. Use when coding
+name: my-code-conventions
+description: Prefer code conventions. Use when coding.
 ---
-# My Coding Style
+# Coding Conventions
 
 Before determine which syntax version to use
 
@@ -17,4 +17,3 @@ Before determine which syntax version to use
 
 - Check local file or file DB in project root, e.g., `db-naming.md`, etc.
   - Use good (prefer) one instead of bad
-

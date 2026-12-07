@@ -1,8 +1,8 @@
 ---
-name: my-code-test-style
-description: Prefer test style. Use when writing tests in any codebase.
+name: my-test-writing-guidelines
+description: Apply test writing guidelines. Use when writing tests in any codebase.
 ---
-# My Test Style
+# Test Writing Guidelines
 
 - List every test and subtest you plan to write and wait until user approves
   before writing

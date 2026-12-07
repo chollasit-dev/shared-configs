@@ -2,9 +2,9 @@
 name: my-correct-term
 description: >-
   Correct domain specific jargons definition with context-awareness while
-  preserve writing style. Use when users correct wording
+  preserve writing style. Use when users correct wording.
 ---
-# My Term Correction Guideline
+# Term Correction Guidelines
 
 - Check the meaning or the description of the word
 - Use correct and better wording if you see fits

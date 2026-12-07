@@ -1,11 +1,10 @@
 ---
-name: my-code-checklist
+name: my-code-checklists
 description: >-
   Plan and verify code changes. Use when the user asks to implement, fix, or
   refactor code.
 ---
-
-# My Code Checklist
+# Code Checklists
 
 ## Before Coding
 
@@ -14,6 +13,6 @@ description: >-
 
 ## After Coding
 
-- Map each requirement and affected workflow to a test you ran or a manual
-  check you performed. Include the outcome.
+- Map each requirement and affected workflow to a test you ran or a manual check
+  you performed. Include the outcome.
 - Flag anything you couldn't verify and say why.

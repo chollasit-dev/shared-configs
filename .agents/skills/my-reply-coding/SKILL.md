@@ -2,20 +2,20 @@
 name: my-reply-coding
 description: >-
   Prefer reply style for answer related to the CWD codebase. Use when user ask
-  about project or files in current workdir
+  about project, or files in CWD or nested directories.
 arguments:
   - test
 argument-hint:
   - true|false|nil
 ---
-# Coding Reply Guideline
+# Coding Reply Guidelines
 
 Every prompt, start reply with "About that, Chin"
 
 ## Scope
 
-Treat this skill as a **user-level** CLAUDE.md which applies to every project
-unless overridden by a project-local CLAUDE.md. Keep guidance here general; put
+Treat this skill as a **user-level** AGENTS.md which applies to every project
+unless overridden by a project-local AGENTS.md. Keep guidance here general; put
 project-specific rules in the project's own file.
 
 ## Working style
@@ -38,6 +38,6 @@ When entering a new project, check
 - `package.json`/`pyproject.toml`/`go.mod`/`Cargo.toml`/or equivalent
 - `Makefile`/`justfile`/`mise.toml`
 - `.github/workflows/`,
-- project-local `CLAUDE.md`
+- project-local `AGENTS.md`
 
 These tell you the actual build/test commands — don't guess.

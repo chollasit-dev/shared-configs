@@ -1,10 +1,10 @@
 ---
 name: my-table-summary
 description: >-
-  Summarize key points in concise Markdown tables. Use when user asks for TL;DR
-  summary in table format
+  Summarize in concise Markdown tables. Use when user asks for TL;DR summary and
+  you see this format fits.
 ---
-# My Table Summary Style
+# Table Summary Style
 
 - Summarize key points in Markdown table format
 - Group related details into columns

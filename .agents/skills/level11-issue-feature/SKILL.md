@@ -6,7 +6,7 @@ description: >-
 argument-hint: summary of the feature
 disable-model-invocation: true
 ---
-# Instructions
+# Issue Feature Instructions
 
 Write the feature issue body for: $ARGUMENTS
 

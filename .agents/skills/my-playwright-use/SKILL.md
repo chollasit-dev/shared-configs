@@ -1,8 +1,8 @@
 ---
 name: my-playwright-use
-description: Playwright instruction. Use when interact with browser via Playwright MCP
+description: Playwright instructions. Use when interact with browser via Playwright MCP.
 ---
-# Playwright Instruction
+# Playwright Instructions
 
 - Capture only the affect area if the change is small and not spread through
   entire page

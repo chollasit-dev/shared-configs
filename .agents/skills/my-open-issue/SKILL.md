@@ -1,8 +1,8 @@
 ---
-name: my-open-issue
+name: my-issue-bug
 description: >-
-  Template for issue. Use when user asks to open an issue on GitHub, GitLab,
-  etc.
+  Template for bug issue. Use when user asks to open issue labeled as bug on
+  GitHub, GitLab, etc.
 arguments:
   - platform
   - template
@@ -11,7 +11,7 @@ argument-hint:
   - <filepath>|nil(template)
 disable-model-invocation: true
 ---
-# Issue Writing Guideline
+# Issue Writing Guidelines
 
 Open $platform issue following the convention below
 
@@ -46,4 +46,3 @@ otherwise ($template == nil), the issue body should be as the following
 2. Step 2
 3. Step 3
 ```
-

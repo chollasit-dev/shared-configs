@@ -1,10 +1,11 @@
 ---
-name: my-code-test-style-go
-description: Prefer Go test style. Use when writing tests in Go codebase.
+name: my-test-writing-guidelines-go
+description: Apply Go test naming and assertion guidelines. Use when writing Go tests.
 ---
-# My Go Test Style
+# Go Test Writing Guidelines
 
-Read and follow /my-code-test-style first
+Read and follow
+[Test Writing Guidelines](../my-test-writing-guidelines/SKILL.md) first
 
 ## Test Name
 

@@ -8,11 +8,11 @@ arguments:
 argument-hint:
   - local|stage|etc(scope)
 ---
-# Git Commit Guideline
+# Git Commit Guidelines
 
 Commit $scope. List commits you gonna create along with files
 
-## Convention
+## Conventions
 
 - Split the changes into multiple commit if needed
 - Always add a blank line between commit title and body

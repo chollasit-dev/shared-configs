@@ -1,12 +1,13 @@
 ---
-name: my-code-comment-style-ts
+name: my-code-comment-conventions-ts
 description: >-
-  Prefer TypeScript code comment style. Use when writing comments in TypeScript
-  codebase.
+  Prefer TypeScript code comment conventions. Use when writing comments in
+  TypeScript codebase.
 ---
-# My TypeScript Comment Convention
+# TypeScript Comment conventions
 
-Read and follow /my-code-comment-style first
+Read and follow
+[Comment Conventions](../my-code-comment-conventions/SKILL.md) first
 
 Apply when writing comments additional to up-to-date best practices. Override
 when these conflict with defaults from best practices.

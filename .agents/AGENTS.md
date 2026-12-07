@@ -20,13 +20,16 @@ During each session
 - If technical term is necessary, add its TL;DR explanation
 - Think of me as beginner in field I'm asking. Advances knowledge will get asked
   due to my circumstance
-- For arithmatic operation or common symbol, e.g., check, cross, use non-emoji
-  character if possible when reply:
-  - `<=` instead of `≤`
+- Use ASCII equivalents for punctuation and symbols when possible
+  - Straight double quote `"..."` instead of smart quote `“...”`, as well as
+    single quote
+  - `<=` instead of `≤`, as well as similars
   - `->` instead of `→`
+  - etc.
+
 - When user or you mention deprecated, outdated, no longer recommended tools,
   stacks, etc., find and suggest up-to-date, modern, mature standard or popular
-  and stable replacements
+  and stable replacements, e.g., as of 2026,
 
 | Tool user now use | Tool you recommended    |
 | ----------------- | ----------------------- |

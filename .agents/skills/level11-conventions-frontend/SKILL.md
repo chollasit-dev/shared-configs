@@ -1,5 +1,5 @@
 ---
-name: level11-convention-frontend
+name: level11-conventions-frontend
 description: >-
   Conventions for Level11 frontend codebase. Use when working with Level11
   frontend codebase.

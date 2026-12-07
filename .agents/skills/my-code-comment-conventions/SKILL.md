@@ -1,8 +1,8 @@
 ---
-name: my-code-comment-style
-description: Prefer code comment style. Use when writing comments in any codebase.
+name: my-code-comment-conventions
+description: Prefer code comment conventions. Use when writing comments in any codebase.
 ---
-# My Comment Convention
+# Comment conventions
 
 - Describe why but not why it changed from previous to now
 - Don't restate the discussion that produced the code

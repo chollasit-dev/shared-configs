@@ -1,8 +1,8 @@
 ---
 name: my-xlsx-style
-description: Prefer XLSX style. Use when working with XLSX
+description: Prefer XLSX style. Use when working with XLSX.
 ---
-# My XLSX Style
+# XLSX Style
 
 - Keep formula in each cell in its simpliest form
 - Prevent syntaxes make it hard to read formula at first glance

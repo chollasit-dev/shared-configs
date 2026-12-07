@@ -1,12 +1,12 @@
 ---
 name: level11-issue-bug
 description: >-
-  Skeletal template for bug issue. Use when user asks to write, draft, or open
-  a bug report issue.
+  Skeletal template for bug issue. Use when user asks to write, draft, or open a
+  bug report issue.
 argument-hint: summary of the bug
 disable-model-invocation: true
 ---
-# Instructions
+# Issue Bug Instructions
 
 Write the bug issue body for: $ARGUMENTS
 
@@ -41,8 +41,8 @@ above>
 - Steps must be concretely actionable: name the exact page (as reached from the
   sidebar), the exact button/menu/field pressed, and the value entered or
   selected — "download a monthly report" is too vague, "press Download PDF on
-  the row" is right. A reader should be able to replay them without asking
-  which screen or control was meant.
+  the row" is right. A reader should be able to replay them without asking which
+  screen or control was meant.
 - Skip `Evidence` entirely rather than leave a placeholder or an empty
   screenshot slot.
 - Never restate the issue title inside the body.
