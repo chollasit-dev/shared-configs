@@ -14,9 +14,12 @@ Commit $scope. List commits you gonna create along with files
 
 ## Conventions
 
-- Split the changes into multiple commit if needed
-- Always add a blank line between commit title and body
+Follow repository conventions first, then override with followings
+
+- Split changes into multiple commit if needed
+- Always add blank line between commit title and body
 - Prefer bullet points for multi-line commit description body over long
   paragraphs
+- Skip article (a, an, the)
 - Write what is done, not what was decided against
 - Do not add co-authored message unless being asked to
