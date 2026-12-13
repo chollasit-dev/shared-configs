@@ -11,6 +11,22 @@ description: Apply test writing guidelines. Use when writing tests in any codeba
 - Add assertion message or label instead of comment description
 - Move to their own helper function instead of code comment step
 
+## Test Name
+
+- Use plain, concise wording for test conditions
+- State exact condition so readers can understand it at first glance, e.g.,
+  `value differs from units times per-unit amount` instead of `inconsistent base`
+- State condition directly without appending `, not ...`
+- Ask user if intended condition is unclear
+
+## Assertion Message
+
+- Use grammatically correct wording
+- Skip articles (`a`, `an`, `the`) where grammar allows
+- Keep messages concise and readable
+- Describe expectation for current case without comparing or referring to other
+  variants
+
 ## Integration Test
 
 - Use existing service functions before reach out to ORM client directly, e.g.,
