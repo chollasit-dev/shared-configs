@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+# shellcheck shell=bash
 
 # $status only works in Zsh
 
@@ -25,15 +25,19 @@ group-args() {
 }
 
 notify-done() {
-  "$@"
-  local exit_code=$?
+  local start=$SECONDS exit_code=0
+  "$@" || exit_code=$?
+  local elapsed=$((SECONDS - start))
 
+  local result=Sucess
+  local details="$elapsed s"
   if [[ $exit_code != 0 ]]; then
-    local body="$*\nCommand failed"
-  else
-    local body="$*\nCommand success"
+    result=Fail
+    details+=" · Exit code $exit_code"
   fi
-  local summary="Long-running Command: ${PWD##*/}"
+  local directory=${PWD##*/}
+  local summary="$result · ${directory:-/}"
+  local body="$*"$'\n'"$details"
 
   notify-send --urgency=critical "$summary" "$body"
   return "$exit_code"
