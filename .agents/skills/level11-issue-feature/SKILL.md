@@ -1,49 +1,47 @@
 ---
 name: level11-issue-feature
 description: >-
-  Skeletal template for feature/backlog issue. Use when user asks to write,
-  draft, or open a feature/backlog issue.
+  When user asks to write, draft, or open Level11 feature or backlog issue,
+  format issue body using feature request template
 argument-hint: summary of the feature
 disable-model-invocation: true
 ---
-# Issue Feature Instructions
+# Level11 Feature Request
 
-Write the feature issue body for: $ARGUMENTS
-
-Fill the template below. Do not add sections it doesn't list.
+- Write issue body from `$ARGUMENTS` using only sections below
 
 ```md
 ### Objective
 
-<1-2 sentences: purposes, what's wanted, and why>
+<desired outcome and reason>
 
 ### Requested by
 
-<firm-wide, `<company_name>`, etc.>
+<requester>
 
 ### Location
 
-<page/module or URL>
+<page, module, or URL>
 
 ### Requested Changes
 
-- ...
-- ...
+- <change>
+- <change>
 
 ### Reference
 
-<screenshot or mockup — only if it adds signal beyond the text above>
+<screenshot or mockup>
 
 ### Related Issue/PR
 
-<optional Issue/PR No.>
+<issue or PR number>
 ```
 
-## Conventions
-
-- `Objective` states the outcome, not the implementation — leave "how" to
-  `Requested Changes`.
-- `Requested Changes` is a flat bullet list, not nested sub-sections per screen
-  or per settings tab — if it needs sub-sections, it's two issues.
-- Skip `Reference` entirely rather than leave a placeholder.
-- Never restate the issue title inside the body.
+- Keep `Objective` to 1-2 sentences
+- Under `Requested by`, identify requester, e.g., firm-wide or `<company_name>`
+- Under `Requested Changes`, list changes as flat bullets
+  - Include implementation details
+  - If changes need subsections, e.g., by screen or settings tab, split issue
+- Unless screenshot or mockup adds information beyond text, skip `Reference`
+- Keep `Related Issue/PR` optional
+- Do not repeat issue title in body
