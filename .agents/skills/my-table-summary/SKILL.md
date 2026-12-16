@@ -1,15 +1,13 @@
 ---
 name: my-table-summary
 description: >-
-  Summarize in concise Markdown tables. Use when user asks for TL;DR summary and
-  you see this format fits.
+  If user asks for TL;DR and details fit rows and columns, summarize key
+  points in Markdown table
 ---
-# Table Summary Style
+# Table Summary
 
-- Summarize key points in Markdown table format
-- Group related details into columns
-- Prefer values, single words, or short phrases in cells over fews columns with
-  long paragraph in each cell
-- Prefer short, plain phrases over technical terms unless
-  - Technical is well-known in project
-  - Plain wording takes many more words
+- Group related details by column
+- Prefer values, single words, or short phrases per cell
+- Prefer plain wording
+  - If well known in project or much shorter than plain wording, allow
+    technical terms

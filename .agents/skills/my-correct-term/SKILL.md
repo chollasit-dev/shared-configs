@@ -1,16 +1,19 @@
 ---
 name: my-correct-term
 description: >-
-  Correct domain specific jargons definition with context-awareness while
-  preserve writing style. Use when users correct wording.
+  When user asks for wording fixes, correct domain-specific terms and
+  definitions in context
 ---
-# Term Correction Guidelines
+# Term Correction
 
-- Check the meaning or the description of the word
-- Use correct and better wording if you see fits
-- Add more details if it requires to understand its core meaning
-- For technical jargon definition (`<vocab>: <definition>`, etc.)
-  - Rewrite if the meaning reference unnecessary jargons
-  - Provide a short definition along side the jargon inside a parenthesis
-  - Try keep it concise as the original unless ask
-- If the context is not clear enough, please ask beforehand
+- Preserve original writing style
+- Check each term's meaning in context
+  - If context is unclear, ask for clarification before editing
+- If needed, revise wording
+  - If core meaning is unclear, add details to explain it
+
+## Technical Definitions
+
+- Rewrite definitions that rely on unnecessary jargon
+- Put short definitions in parentheses next to technical terms
+- Unless user asks otherwise, prefer definitions no longer than originals

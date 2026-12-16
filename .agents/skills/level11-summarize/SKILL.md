@@ -1,35 +1,28 @@
 ---
-name: level11-summarization
+name: level11-summarize
 description: >-
-  Summarize changes merged into Level11 develop branch and its tech stack
-  updates from following period. Use for periodically recaps.
+  For periodic Level11 recaps, summarize changes merged into `develop`,
+  Ant Design updates, and React updates during requested date range
 arguments:
   - duration
 argument-hint:
   - this_week|last_month|<date_range>|etc
 ---
-# Weekly Summariaztion Instructions
+# Level11 Recap
 
-Summarize all changes during $duration for followings
+- Cover all changes during `$duration`
 
-## Level11 Develop Branch Changes
+## Level11 Changes
 
-- Group by author
-- Open and close PR date
+- Group changes merged into `develop` by author
+- Include opening and closing dates for each PR
 
-## Tech Stack
+## Ant Design Updates
 
-During $duration, are there any
+- List new features
+- Flag bug fixes that let Level11 remove workarounds
+- Identify breaking changes caused by updates to React internals
 
-Ant Design
+## React Updates
 
-- New features
-- Bug fixes that can remove their workaround
-- Breaking changes: cause by
-  - React internal changes
-
-React
-
-- New features
-- Deprecated
-- Breaking changes
+- List new features, deprecations, and breaking changes

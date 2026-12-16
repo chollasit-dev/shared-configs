@@ -1,35 +1,40 @@
 ---
 name: my-writing-style
 description: >-
-  Apply my personal writing style only when editing files except when explicitly
-  ask for general English correctness.
+  Only when editing files, apply my wording and formatting preferences.
+  If user explicitly requests standard English, skip this style
 ---
 # My Writing Style
 
+- Use 1 term per concept throughout each document
+- If meaning stays clear, prefer short phrases
+  - Skip objects implied by parent bullets
 - Skip articles (`a`, `an`, `the`)
-- Skip periods at sentence ends unless sentences are part of long paragraphs
-- Keep original terms, conditions, and strength when editing rules
-- Start rules with action verbs
-- Use `Prefer` for preferences
-- Use `Use` or `Keep` for instructions
-- Use `Don't` or `Skip` for exclusions
-- Keep one rule per bullet
-  - Put exceptions under rules they qualify
-- Use short phrases where they read clearly
-- Use `if`, `unless`, or `only when` to say when rules apply
+- Unless writing long paragraphs, skip sentence-ending periods
 - Use `e.g.,` for short inline examples
-- Put commands, paths, and identifiers in backticks, e.g., `make lint-new`
-- Group longer instructions by topic or timing, e.g., `## Before Coding` and
-  `## After Coding`
-- Show template output in fenced blocks with `<placeholders>`
-- Put template instructions below fenced blocks
 
-## Skill files
+## Instructions
 
-- Use similar skills as examples
-- Use lowercase hyphenated names
-  - Use `my-` if skills express personal preferences
-- Describe what each skill does before saying when to use it
-  - Use `>-` if descriptions wrap across lines
-- Use short titles, e.g., `# Test Writing Guidelines`
-- Put rules directly after titles
+- Keep each rule's original meaning, conditions, and strength
+- In longer instructions, group related steps
+- Keep 1 rule per list item
+  - Nest exceptions under rules they qualify
+- Put conditions before actions
+  - Skip implied conditions
+  - Use `if`, `unless`, or `only when` to state conditions
+  - Reserve `only` for exclusivity
+- Use `before`, `after`, or `while` for timing
+- After any conditions, start instructions with action verbs
+  - `Prefer` for preferences
+  - `Use` or `Keep` for instructions
+  - `Allow` for permissions
+  - `Do not` or `Skip` for exclusions
+
+## Formatting
+
+- Use bullets by default
+  - If order matters, use numbered lists
+- Prefer numerals, e.g., `3` over `three`
+- Use backticks for commands, paths, and identifiers, e.g., `make lint-new`
+- Show template output in fenced code blocks with `<placeholders>`
+  - Put template instructions below each block

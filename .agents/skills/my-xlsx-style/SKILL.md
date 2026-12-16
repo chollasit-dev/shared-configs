@@ -1,20 +1,20 @@
 ---
 name: my-xlsx-style
-description: Prefer XLSX style. Use when working with XLSX.
+description: >-
+  When working with XLSX files, use simple formulas, basic formatting,
+  and uncluttered sheets
 ---
 # XLSX Style
 
-- Keep formula in each cell in its simpliest form
-- Prevent syntaxes make it hard to read formula at first glance
-  - No display logic: accounting, color, etc. Only keep basic formatting:
-    general number, zero-trailing that make decimal aligned, etc.
-  - No type conversion
-  - No unnecessary IF, IFERROR unless ask
-  - etc.
+- Prefer 1 self-contained sheet without cross-sheet references
+- Keep sheets uncluttered for personal use or live presentations
+  - Unless user asks for text notes, skip them
+- Use only basic cell formatting, e.g., general number format or trailing zeros
+  to align decimal places
 
-- Keep the sheet clean, consider every workbook meant for personal use or
-  presentation with me explain each detail. So, unless asked to
-  - Do not any text note
+## Formulas
 
-- Prefer working on a self-contained single sheet, no interlace or reference
-  between sheets
+- Use simplest formula for each cell
+- Keep display logic out of formulas, e.g., accounting formats and colors
+- Do not convert data types in formulas
+- Unless user requests them, skip unnecessary `IF` and `IFERROR` calls
