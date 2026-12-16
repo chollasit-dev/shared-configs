@@ -2,14 +2,34 @@
 
 ## Engineer Term Singular vs. Plural
 
-- checklist vs. checklists
-- convention vs. conventions
-- style vs. styles
-- tech stack vs. tech stacks
+- checklist: One list of checks, even if it contains several items.
+- checklists: Multiple separate lists of checks.
+
+- convention: One agreed way to do something.
+- conventions: Multiple agreed ways to do different things, such as naming and formatting.
+
+- guideline: One recommendation for how to do something.
+- guidelines: Multiple recommendations, even when collected in one document.
+
+- note: One written remark or reminder.
+- notes: Multiple recorded points, even when collected in one document, such as meeting notes.
+
+- prompt: One input that asks an AI to respond or do something, even if it contains several instructions.
+- prompts: Multiple separate inputs that each ask an AI to respond or do something.
+
+- style: One consistent approach to writing or formatting.
+- styles: Multiple distinct approaches to writing or formatting.
+
+- tech stack: One combination of technologies used together.
+- tech stacks: Multiple distinct combinations of technologies.
+
+## Similar Term
+
+- guidance: Advice or direction in general, without counting individual recommendations.
+- guideline: One specific recommendation someone can follow.
 
 ## Skill Naming
 
-- Skill directory name variant usually at end of name for ease of scanning skill
-  list by name
-  - By programming language: `*-go`, `*-ts`
-- Use directory name as skill name too
+- Use directory name as skill name
+- Skill name variant is at end of name for readability
+  - By programming language, must be suffix: `*-go`, `*-ts`

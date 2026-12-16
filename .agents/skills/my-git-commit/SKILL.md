@@ -1,25 +1,27 @@
 ---
 name: my-git-commit
 description: >-
-  Prefer commit message style. Use when user asks to commit changes or draft
-  commit message.
+  When user asks to commit changes or draft commit messages, follow my
+  commit workflow and message style
 arguments:
   - scope
 argument-hint:
   - local|stage|etc(scope)
 ---
-# Git Commit Guidelines
+# Git Commits
 
-Commit $scope. List commits you gonna create along with files
+- Apply repository conventions first
+  - If conventions conflict with this skill, follow this skill
+- If user asks to commit changes, follow these steps
+  1. If needed, plan separate commits for changes in `$scope`
+  2. List planned commits with files in each
+  3. Commit changes in `$scope` as planned
 
-## Conventions
+## Commit Messages
 
-Follow repository conventions first, then override with followings
-
-- Split changes into multiple commit if needed
-- Always add blank line between commit title and body
-- Prefer bullet points for multi-line commit description body over long
-  paragraphs
-- Skip article (a, an, the)
-- Write what is done, not what was decided against
-- Do not add co-authored message unless being asked to
+- Describe completed work
+- Skip rejected alternatives
+- Leave blank line between title and body
+- Prefer bullets over long paragraphs for multiline bodies
+- Skip articles (`a`, `an`, `the`)
+- Only if requested, add co-author credit
