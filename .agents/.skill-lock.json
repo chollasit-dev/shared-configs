@@ -11,15 +11,28 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
     "zed",
+    "zencoder",
     "claude-code"
   ],
   "skills": {
+    "code-review": {
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "installedAt": "2026-12-15T02:45:43.878Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-15T02:45:43.878Z"
+    },
     "diagnosing-bugs": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.048Z",
@@ -83,17 +96,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-08T09:11:13.043Z"
-    },
-    "implement-spec": {
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
-      "installedAt": "2026-12-08T09:11:13.045Z",
-      "pluginName": "mattpocock-skills",
-      "skillFolderHash": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
-      "skillPath": "skills/engineering/implement-spec/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.045Z"
     },
     "to-spec": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",

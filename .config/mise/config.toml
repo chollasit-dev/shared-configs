@@ -68,7 +68,10 @@ WORKMUX_BACKEND = "tmux"
 default_mode = "symlink"
 
 [dotfiles]
-"~/.agents" = { source = "~/shared-configs/.agents", mode = "copy" }
+"~/.agents" = { source = "~/shared-configs/.agents", mode = "copy", exclude = [
+  ".skill-lock.json",
+] }
+"~/.agents/.skill-lock.json" = { source = "~/shared-configs/.agents/.skill-lock.json" }
 "~/.claude" = { source = "~/shared-configs/.agents", mode = "symlink-each" }
 "~/.claude/settings.json" = { source = "~/shared-configs/.claude/settings.json" }
 "~/.codex" = { source = "~/shared-configs/.codex", mode = "symlink-each" }
