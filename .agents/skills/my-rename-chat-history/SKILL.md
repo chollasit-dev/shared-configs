@@ -1,0 +1,37 @@
+---
+name: my-rename-chat-history
+description: >-
+  When user asks to rename chat history, apply my title format to current
+  chat or all chats in current project or directory
+arguments:
+  - scope
+argument-hint:
+  - this|all
+---
+# Rename Chat History
+
+- If `$scope` is `this`, rename current chat
+- If `$scope` is `all`, rename all chats in current project or directory
+
+## Title Format
+
+```text
+<title scope>: <description>
+```
+
+- Use short, familiar terms for both parts of title
+
+## Title Scope
+
+- If scope from existing chat title in current directory fits most of chat
+  content, reuse it
+- Use singular terms
+- Capitalize only first word
+  - Keep standard acronym capitalization
+- Skip `-ing` forms
+
+## Description
+
+- Summarize chat's main topic
+- Start with lowercase letter
+- Skip articles (`a`, `an`, `the`)
