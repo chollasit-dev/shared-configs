@@ -1,28 +1,24 @@
 ---
 name: level11-conventions-backend
 description: >-
-  Conventions for Level11 backend codebase. Use when working with Level11
-  backend codebase.
+  When working on Level11 backend code, apply conventions for Go helpers,
+  XLSX exports, UI errors, and internal logs
 ---
 # Level11 Backend Conventions
 
-## General code pattern
-
-- Use `lo.` helpers where an inline expression is preferred
-- Some handlers use `lo.uniq` before passing data to their service layers
+- If inline expressions are preferred, use `lo` helpers, e.g., `lo.Uniq` in
+  handlers before passing data to service layer
 - Otherwise, use plain imperative code, e.g., `if x == "" { x = y }`
 
-## XLSX export (backend)
+## XLSX Exports
 
-- Report module: dedicated `*_excel.go`
-- Others: inline inside service function
+- In report module, use dedicated `*_excel.go` file
+- In other modules, inline export code in service function
 
-## Logging
+## UI Errors and Internal Logs
 
-- UI
-  - Use period, not semicolon
-  - Format: `<error>. Please <suggestion>`
-- Internal
-  - Always use lowercase except
-    - 3rd-party: service or product (Chrome, OpenTelemetry, etc.)
-    - Scope: `Cache: <description>`
+- For UI errors, use `<error>. Please <suggestion>`
+  - Separate sentences with periods instead of semicolons
+- For internal logs, use lowercase except for
+  - Third-party service or product names, e.g., Chrome, OpenTelemetry
+  - Scope labels, e.g., `Cache: <description>`

@@ -1,9 +1,10 @@
 ---
 name: level11-database
 description: >-
-  Read and follow before performing any Level11 database operation, including
-  read-only queries and schema inspection.
+  Before any Level11 database operation, including read-only queries and
+  schema inspection, check table schemas in `table.sql`
 ---
-# Level11
+# Level11 Table Schemas
 
-- Consider `table.sql` as a source of truth for database table schema
+- Before any Level11 database operation, including read-only queries and
+  schema inspection, use `table.sql` as source of truth for table schemas

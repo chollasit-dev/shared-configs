@@ -1,13 +1,14 @@
 ---
 name: my-playwright-use
-description: Playwright instructions. Use when interact with browser via Playwright MCP.
+description: >-
+  When controlling browser via Playwright MCP, use my browser, workspace,
+  and screenshot preferences
 ---
-# Playwright Instructions
+# Playwright MCP
 
-- Capture only the affect area if the change is small and not spread through
-  entire page
-- Always open in headed mode unless ask not to
-- Open browser and Playwright console in their own empty non-special Hyprland
-  workspace silently, no switching active workspace to those
-- 1 browser with multiple tabs instead of open multiple browser for different
-  tasks
+- Unless user explicitly asks otherwise, use headed mode
+- Open browser and Playwright console silently in their own empty,
+  non-special Hyprland workspace
+  - Keep current workspace active
+- Use separate tabs in 1 browser for different tasks
+- If change is small and localized, limit screenshot to affected area

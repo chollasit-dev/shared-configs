@@ -1,19 +1,18 @@
 ---
 name: my-code-conventions
-description: Prefer code conventions. Use when coding.
+description: >-
+  When writing code, choose syntax for target environment and follow
+  local naming conventions
 ---
 # Coding Conventions
 
-Before determine which syntax version to use
-
-- For non-project, standalone file, prefer newest syntaxes possible
-- For project-based, check if
-  - Targets an environment that supports new syntaxes
-  - If language use transpiler, check if can convert new syntaxes down to target
-    environment
-  - If none is specified, use latest syntaxes
+- For standalone files outside projects, prefer latest possible syntax
+- Before choosing project syntax, check target environment's syntax support
+  - If project uses transpiler, check whether it can convert new syntax
+    for target environment
+  - If project specifies no target, use latest syntax
 
 ## Naming
 
-- Check local file or file DB in project root, e.g., `db-naming.md`, etc.
-  - Use good (prefer) one instead of bad
+- Check local file or naming database in project root, e.g., `db-naming.md`
+- Use preferred names over those marked as bad

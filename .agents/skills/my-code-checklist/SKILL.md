@@ -1,18 +1,29 @@
 ---
-name: my-code-checklists
+name: my-code-checklist
 description: >-
-  Plan and verify code changes. Use when the user asks to implement, fix, or
-  refactor code.
+  When user asks to implement, fix, or refactor code, get approval for
+  planned changes, then verify requirements and affected workflows
 ---
-# Code Checklists
+# Code Change Checklist
 
-## Before Coding
+1. List requirements and potentially affected workflows
+2. Share list with user
+3. Before editing code, wait for user approval
+4. After coding, run [code quality checks](#code-quality)
+5. Prepare [verification report](#verification-report)
 
-- List the requirements and the workflows the change could affect.
-- Share the list with the user and wait for their signal before editing code.
+## Code Quality
 
-## After Coding
+- Check for abstraction leaks
+- If behavior changed, update tests
+  - Add only necessary cases
+- Verify authorization for affected UI actions, API endpoints, service
+  operations that modify data, and access to individual resources
+- If applicable, run project's lint and dependency vulnerability checks
+- For visible UI changes, attach screenshots to pull request
 
-- Map each requirement and affected workflow to a test you ran or a manual check
-  you performed. Include the outcome.
-- Flag anything you couldn't verify and say why.
+## Verification Report
+
+- For each requirement and affected workflow, list tests or manual checks
+  performed with results
+- Flag anything unverified with reason

@@ -1,13 +1,12 @@
 ---
 name: level11-conventions-frontend
 description: >-
-  Conventions for Level11 frontend codebase. Use when working with Level11
-  frontend codebase.
+  When working on Level11 frontend code, uppercase `tab` query values
+  and format Ant Design error notifications
 ---
 # Level11 Frontend Conventions
 
-- Tab page query string: use all uppercase letters `/foo?tab=BAR`
-
-- Error AntD notification message
+- Use uppercase `tab` query values, e.g., `/foo?tab=BAR`
+- For Ant Design error notifications, use either format
   - `Error with Foo Bar Baz`
   - `Cannot Perform Foo Bar Baz`

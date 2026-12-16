@@ -1,36 +1,40 @@
 ---
 name: level11-code-checklist
-description: Checklist for Level11 codebase. Use when user asks to commit or open a PR.
+description: >-
+  Before opening PR or when user requests review, check Level11 code quality,
+  module boundaries, database operations, and UI messages
 ---
-# Level11 Checklist
+# Level11 Code Checklist
 
-## Before PR
+- Apply [code quality checks](../my-code-checklist/SKILL.md#code-quality)
 
-Recheck the following checklist before each PR, or if stricter, before each
-commit
+## Module Boundaries
 
-### Permission
+- Check dependencies across modules and layers, e.g., imported functions,
+  components, types, and constants
+- If another module owns behavior or data, use its public interfaces
+- Keep implementation details local to owning module or layer
+- Reuse shared code only when consumers should follow same behavior or contract
+- Map between local and shared representations at module or layer boundaries
+- After changing representations, verify behavior and shared contracts
 
-- UI: button, etc.
-- Endpoints gate (middleware): new routes
-- Service function gate: non-readonly, action-based
-- Resources: `authz.AccessiblePortfolios`, `CachedChecker`, etc.
+## Database Operations
 
-### Database Interaction
+- Wrap database writes in `activity.WithLog` with matching `activity.Info`
+- When loading related Go Ent nodes, do not run unnecessary SQL queries
+  - If unnecessary queries persist, try manual SQL query and scan first
 
-- No unnecessary multiple SQL queries for connected go Ent node. If not, try
-  manual SQL query + scan first
+## UI Text
 
-## Reminder
-
-### Code Quality
-
-- [ ] Tests added or updated for the changed behaviour
-- [ ] Schema changes: `migrations/` and `table.sql` are in sync, version bumped
-      per `semver.md`
-- [ ] DB writes are wrapped in `activity.WithLog` with a matching
-      `activity.Info`
-- [ ] New UI strings go through `useT`
-- [ ] Go vulnerability test
-- [ ] `make lint-new` and `yarn lint-ci` pass (no new lint issues)
-- [ ] Screenshots attached for UI changes
+- Use `useT` for new UI strings
+- Trace where longer messages appear in UI, e.g., API warnings, Ant Design
+  inline validation errors, and logs shown in tables
+- At normal and narrow widths, compare original and revised messages in
+  rendered UI
+  - Test long inserted values
+  - Check affected text in English and Thai
+- When messages appear or clear, check what moves, e.g., fields, buttons,
+  table columns, and rows
+- Check for wrapping, clipping, overlap, and unexpected scrolling
+- Keep warnings and validation errors readable
+- If table cells truncate log messages, give users access to full messages

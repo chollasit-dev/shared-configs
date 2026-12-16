@@ -1,22 +1,20 @@
 ---
 name: my-test-writing-guidelines-go
-description: Apply Go test naming guidelines. Use when writing Go tests.
+description: >-
+  When writing Go tests, name each test by one-word path and condition
 ---
-# Go Test Writing Guidelines
+# Go Test Names
 
-Read and follow
-[Test Writing Guidelines](../my-test-writing-guidelines/SKILL.md) first
-
-## Test Name
+- Follow [Test Writing Guidelines](../my-test-writing-guidelines/SKILL.md) first
 
 ```text
 <path>: <condition>
 ```
 
-- Use one word for path
+- Use 1 word for `<path>`
 
-Example
+## Examples
 
-- qualified: no fee row
-- qualified: fee equals gain
-- unqualified: positive fee row
+- `qualified: no fee row`
+- `qualified: fee equals gain`
+- `unqualified: positive fee row`

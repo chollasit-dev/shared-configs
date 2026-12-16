@@ -1,9 +1,12 @@
 ---
 name: my-code-comment-conventions
-description: Prefer code comment conventions. Use when writing comments in any codebase.
+description: >-
+  When writing code comments in any codebase, explain why current
+  implementation was chosen
 ---
-# Comment conventions
+# Comment Conventions
 
-- Describe why but not why it changed from previous to now
-- Don't restate the discussion that produced the code
-- Don't include a caller's concern
+- Explain reasons for current implementation
+- Skip reasons for changing previous implementation
+- Skip discussion that led to implementation
+- Skip caller's concerns

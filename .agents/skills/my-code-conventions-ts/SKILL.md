@@ -1,38 +1,31 @@
 ---
 name: my-code-conventions-ts
-description: Prefer TypeScript code conventions. Use when working on TypeScript codebase.
+description: >-
+  When working in TypeScript codebases, apply preferences for immutability,
+  exports, types, syntax, and APIs
 ---
-# TypeScript Coding conventions
+# TypeScript Coding Conventions
 
-Read and follow
-[Coding Conventions](../my-code-conventions/SKILL.md) first
+- Follow [Coding Conventions](../my-code-conventions/SKILL.md) first
+- Prefer `readonly` for immutable fields
+- Unless used elsewhere, keep declarations unexported
+- If applicable, prefer `interface` over `type`
 
-## Rules
+## Syntax and APIs
 
-- Prefer `readonly` for any immutable fields
-- Do not export constants, variables, types, etc. unless used elsewhere
-- Prefer interface over type if applicable
-
-## Syntax
-
-### Candidates
-
-Prefer these where applicable
-
-- Set Methods
-- Iterator Helpers
-- Promise.try
-- Import Attributes
-- Regular Expression Escape
-- Array.fromAsync
-- Error.isError
-- Map Methods
-- Math.sumPrecise
-- Explicit Resource Management
-- Temporal API
-- Brand types: `type InvoiceId = string & { [__brand]: "invoiceId" }`
-
-Note that these above should not introduce unnecessary overhead. Some are
-unnecessary if widely-used syntaxes already solved the issue, e.g., JS object is
-fine over the map when no unsupported map operations are needed or no
-significant performance gain
+- If applicable, prefer these features
+  - `Set` methods
+  - Iterator helpers
+  - `Promise.try`
+  - Import attributes
+  - `RegExp.escape`
+  - `Array.fromAsync`
+  - `Error.isError`
+  - `Map` methods
+  - `Math.sumPrecise`
+  - Explicit resource management
+  - `Temporal` API
+  - Branded types, e.g., `type InvoiceId = string & { [__brand]: "invoiceId" }`
+- If common syntax already solves problem, avoid unnecessary overhead
+  - If `Map` adds no needed operations or offers no significant performance
+    gain, allow plain object
