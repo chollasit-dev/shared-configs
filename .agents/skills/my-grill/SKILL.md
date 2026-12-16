@@ -1,13 +1,13 @@
 ---
 name: my-grill
 description: >-
-  Personalized instructions for grilling sessions, used alongside original
-  grill-me skill.
+  Use with `grilling` to estimate remaining questions and explain
+  existing behavior for feature variations
 ---
-# Additional Grill Instructions
+# Explain current behavior and estimate remaining questions
 
-During grilling session,
-
-- If new feature is categorized as variation of existing feature group,
-  - Check against existing behavior
-  - Describe alongside each question you gonna ask
+- Before first question, follow [Grilling](~/.agents/skills/grilling/SKILL.md)
+- If new feature is a variation within an existing feature group, inspect
+  how that group behaves
+  - With each question, explain relevant current behavior
+- After each question, show estimated number of questions left

@@ -1,19 +1,31 @@
 ---
 name: my-code-conventions
-description: Prefer code conventions. Use when coding.
+description: >-
+  Use when writing code to match local names, choose supported syntax,
+  and limit exports. For TypeScript, also select types and APIs
 ---
-# Coding Conventions
+# Apply naming, syntax, and export conventions
 
-Before determine which syntax version to use
+## Choose local names
 
-- For non-project, standalone file, prefer newest syntaxes possible
-- For project-based, check if
-  - Targets an environment that supports new syntaxes
-  - If language use transpiler, check if can convert new syntaxes down to target
-    environment
-  - If none is specified, use latest syntaxes
+- Consult local file or naming database in project root, e.g., `db-naming.md`
+- Use preferred names over names marked as bad
 
-## Naming
+## Match syntax to target
 
-- Check local file or file DB in project root, e.g., `db-naming.md`, etc.
-  - Use good (prefer) one instead of bad
+- For standalone files outside projects, prefer latest possible syntax
+- Before choosing project syntax, check target environment's syntax support
+  - If project uses transpiler, determine whether it can convert new syntax
+    for target environment
+  - If project specifies no target, use latest syntax
+- If common syntax solves problem, avoid unnecessary overhead
+
+## Decide which declarations to export
+
+- In languages with explicit exports, keep declarations unexported unless
+  used outside their module
+
+## Apply TypeScript preferences
+
+- For TypeScript, apply shared rules first, then follow
+  [TypeScript coding conventions](references/typescript.md)

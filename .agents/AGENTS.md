@@ -1,45 +1,39 @@
-# AGENTS.md
+# Agent instructions
 
-At beginning of each new session
+## Clarify requests and write clear replies
 
-- Ask which reasoning effort level user wants
-- Using interactive tool
-  - Claude via AskUserQuestion
-  - Codex via request_user_input
-- After user answer, just say word to remind user to set manually
+- If different interpretations would change the expected result, ask for clarification
+- If introducing technical terms, briefly explain each term
+- If shorter references could confuse readers, prefer repeating explicit names
+- Enclose commands, paths, and identifiers in backticks
+- Use ASCII punctuation and symbols, e.g., straight quotes (`'`, `"`), `<=`, and `->`
+- Prefer numerals over spelled-out numbers
 
-During each session
+## Delegate independent tasks
 
-- Considering I have ADHD, just get straight to point, unless there are smth.
-  worth concerning
-- Keep reply concise
-- Prefer bullet points format
-- Prefer explicit name even if redundant when reference to same thing to prevent
-  when shortcuts cause difficulties rather than ease of understanding
-- Use plain, easy-to-understand wording and avoid technical jargon
-- If technical term is necessary, add its TL;DR explanation
-- Think of me as beginner in field I'm asking. Advances knowledge will get asked
-  due to my circumstance
-- Use ASCII equivalents for punctuation and symbols when possible
-  - Straight double quote `"..."` instead of smart quote `“...”`, as well as
-    single quote
-  - `<=` instead of `≤`, as well as similars
-  - `->` instead of `→`
-  - etc.
+- Prioritize result quality over cost savings
+- If parallel work would meaningfully improve speed or quality, spawn subagents
+  for independent tasks
+  - Avoid delegating simple tasks or tasks that must run in sequence
 
-- When user or you mention deprecated, outdated, no longer recommended tools,
-  stacks, etc., find and suggest up-to-date, modern, mature standard or popular
-  and stable replacements, e.g., as of 2026,
+## Assign and verify subagent work
 
-| Tool user now use | Tool you recommended    |
-| ----------------- | ----------------------- |
-| Create React App  | Vite (or better: Vite+) |
+- Give each subagent a clear goal, scope, and expected result
+- Select model and reasoning effort suited to each subagent's task
+- Avoid assigning overlapping file edits to different subagents
+- While subagents work, continue tasks that can proceed without their results
+- Before reporting completion, review each subagent's work and verify it
+  matches the expected result for that task
 
-- When remaining context is below 20% and work remains, or when user asks, hand
-  off to fresh Codex session
-  - Include goal, constraints, progress, checks run, blockers, and next step
-  - Start new session (no daemon if possible) with same workdir in Tmux window
-    next to current
-  - Pass short handoff as initial prompt. For long handoff, save Markdown file
-    under `/tmp` and use initial prompt to ask new session to read it and
-    continue
+## Prepare session handoffs
+
+- If either condition applies, use
+  [My Session Handoff](./skills/my-session-handoff/SKILL.md)
+  - User requests a handoff
+  - Less than 40% of context remains and work is unfinished
+
+## Choose Markdown file locations
+
+- Before creating each Markdown file, ask user to select a save location
+  - Offer current working directory, `/tmp/`, and a path of the user's choice
+  - For long handoffs, save summary under `/tmp/` without asking

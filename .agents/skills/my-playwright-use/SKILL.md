@@ -1,13 +1,13 @@
 ---
 name: my-playwright-use
-description: Playwright instructions. Use when interact with browser via Playwright MCP.
+description: >-
+  Use when controlling a browser through Playwright MCP to choose browser
+  mode, Hyprland workspace, and tabs
 ---
-# Playwright Instructions
+# Arrange Playwright MCP browser and console
 
-- Capture only the affect area if the change is small and not spread through
-  entire page
-- Always open in headed mode unless ask not to
-- Open browser and Playwright console in their own empty non-special Hyprland
-  workspace silently, no switching active workspace to those
-- 1 browser with multiple tabs instead of open multiple browser for different
-  tasks
+- Unless user explicitly requests otherwise, use headed mode
+- Open browser and Playwright console silently together in their own empty,
+  non-special Hyprland workspace
+  - Keep current workspace active
+- In 1 browser, use different tabs for different tasks

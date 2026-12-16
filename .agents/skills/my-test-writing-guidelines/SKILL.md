@@ -1,33 +1,43 @@
 ---
 name: my-test-writing-guidelines
-description: Apply test writing guidelines. Use when writing tests in any codebase.
+description: >-
+  Before writing tests, get user approval for planned tests and subtests.
+  Apply conventions for test structure, names, assertions, Go tests,
+  and integration test data access
 ---
-# Test Writing Guidelines
+# Get test plan approval and write tests
 
-- List every test and subtest you plan to write and wait until user approves
-  before writing
-- Don't add tests for every feature by default. Add one only if its value
-  outweighs its maintenance cost.
-- Add assertion message or label instead of comment description
-- Move to their own helper function instead of code comment step
+## Select tests for approval
 
-## Test Name
+1. Unless test value outweighs maintenance cost, skip test
+2. List every planned test and subtest
+3. Before writing tests, wait for user approval of plan
 
-- Use plain, concise wording for test conditions
-- State exact condition so readers can understand it at first glance, e.g.,
-  `value differs from units times per-unit amount` instead of `inconsistent base`
-- State condition directly without appending `, not ...`
-- Ask user if intended condition is unclear
+## Structure test steps
 
-## Assertion Message
+- Use labels or assertion messages instead of descriptive comments
+- Extract steps into helper functions instead of using comments as step labels
 
-- Use grammatically correct wording
-- Skip articles (`a`, `an`, `the`) where grammar allows
-- Keep messages concise and readable
-- Describe expectation for current case without comparing or referring to other
-  variants
+## State condition in each test name
 
-## Integration Test
+- If intended condition is unclear, ask user to clarify
+- Name exact condition plainly and concisely, e.g.,
+  `value differs from units times per-unit amount` instead of
+  `inconsistent base`
+- Omit `, not ...` suffix
+- For Go tests, use `<path>: <condition>` and limit `<path>` to 1 word, e.g.,
+  - `qualified: no fee row`
+  - `qualified: fee equals gain`
+  - `unqualified: positive fee row`
 
-- Use existing service functions before reach out to ORM client directly, e.g.,
-  `UserAll()[0]` instead of `client.Query.Users().First()`
+## Write assertion messages for current case
+
+- Describe expected result without referring to other variants
+- Keep wording grammatical, concise, and readable
+- If grammar allows, omit articles (`a`, `an`, `the`)
+
+## Choose how integration tests access data
+
+- Before accessing object-relational mapping (ORM) client directly, use
+  existing service functions, e.g., `UserAll()[0]` instead of
+  `client.Query.Users().First()`
