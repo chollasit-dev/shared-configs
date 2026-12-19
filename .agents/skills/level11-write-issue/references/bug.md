@@ -1,14 +1,4 @@
----
-name: level11-issue-bug
-description: >-
-  When user asks to write, draft, or open Level11 bug issue, format issue
-  body using bug report template
-argument-hint: summary of the bug
-disable-model-invocation: true
----
 # Level11 Bug Report
-
-- Write issue body from `$ARGUMENTS` using only sections below
 
 ```md
 ### Description
@@ -42,13 +32,12 @@ disable-model-invocation: true
   - Specify values entered or selected
 - Keep `Expected` and `Actual` to 1 line each
 - Only if root cause is known, include `Cause` in 1 line
-  - Skip investigation details
-- Unless evidence adds information beyond text, skip `Evidence`
+  - Omit investigation details
+- Unless evidence adds information beyond text, omit `Evidence`
 
 ## Style
 
 - Prefer 1 sentence per field
 - If any field needs more than 3 sentences, split or narrow issue
-- Do not repeat issue title in body
-- Skip emoji headings and decorative dividers (`---`)
+- Omit emoji headings and decorative dividers (`---`)
 - Do not bold every noun

@@ -31,5 +31,7 @@
 ## Skill Naming
 
 - Use directory name as skill name
-- Skill name variant is at end of name for readability
-  - By programming language, must be suffix: `*-go`, `*-ts`
+- Keep variants of the same task in 1 skill
+  - Put short variations under conditional headings in `SKILL.md`
+  - Link detailed variations from `SKILL.md` to files in `references/`,
+    e.g., `references/typescript.md`

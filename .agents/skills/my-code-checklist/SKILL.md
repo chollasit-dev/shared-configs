@@ -25,5 +25,5 @@ description: >-
 ## Verification Report
 
 - For each requirement and affected workflow, list tests or manual checks
-  performed with results
-- Flag anything unverified with reason
+  performed and their results
+- Flag anything unverified and explain why

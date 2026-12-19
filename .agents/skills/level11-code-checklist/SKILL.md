@@ -6,7 +6,7 @@ description: >-
 ---
 # Level11 Code Checklist
 
-- Apply [code quality checks](../my-code-checklist/SKILL.md#code-quality)
+- Run [code quality checks](../my-code-checklist/SKILL.md#code-quality)
 
 ## Module Boundaries
 
@@ -27,7 +27,7 @@ description: >-
 ## UI Text
 
 - Use `useT` for new UI strings
-- Trace where longer messages appear in UI, e.g., API warnings, Ant Design
+- Trace where UI displays longer messages, e.g., API warnings, Ant Design
   inline validation errors, and logs shown in tables
 - At normal and narrow widths, compare original and revised messages in
   rendered UI

@@ -1,12 +1,5 @@
----
-name: my-code-conventions-ts
-description: >-
-  When working in TypeScript codebases, apply preferences for immutability,
-  exports, types, syntax, and APIs
----
 # TypeScript Coding Conventions
 
-- Follow [Coding Conventions](../my-code-conventions/SKILL.md) first
 - Prefer `readonly` for immutable fields
 - Unless used elsewhere, keep declarations unexported
 - If applicable, prefer `interface` over `type`
