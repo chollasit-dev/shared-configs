@@ -19,7 +19,8 @@ disable-model-invocation: true
 2. Choose issue body template
    - If `$template` is file path, use that file
    - If `$template` is `nil`, use default template below
-3. On `$platform`, open issue with bug label
+3. Open issue on `$platform` using chosen title style, selected body template,
+   and bug label
 
 ## Default Template
 

@@ -1,8 +1,8 @@
 ---
 name: my-playwright-use
 description: >-
-  When controlling browser via Playwright MCP, use my browser, workspace,
-  and screenshot preferences
+  When controlling browser via Playwright MCP, use these browser,
+  workspace, and screenshot preferences
 ---
 # Playwright MCP
 

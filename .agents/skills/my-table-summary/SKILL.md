@@ -9,5 +9,5 @@ description: >-
 - Group related details by column
 - Prefer values, single words, or short phrases per cell
 - Prefer plain wording
-  - If well known in project or much shorter than plain wording, allow
-    technical terms
+  - If technical terms are well known in project or much shorter than
+    plain wording, allow them

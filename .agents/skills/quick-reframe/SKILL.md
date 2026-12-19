@@ -2,8 +2,8 @@
 name: quick-reframe
 description: >-
   When user asks for quick reframing, flag missing considerations and
-  rewrite user's description with domain terms. Skip glossary and field
-  comparisons in final response
+  rewrite user's description with domain terms. In final response, omit
+  only glossary and comparisons with neighboring fields
 disable-model-invocation: true
 ---
 # Quick Reframe

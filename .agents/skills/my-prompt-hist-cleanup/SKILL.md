@@ -14,5 +14,5 @@ description: >-
 3. Remove exact and near duplicates from remaining prompts
    - If task and requirements match, treat prompts as duplicates even if
      wording or formatting differs
-   - Keep clearest, most complete version of each
-4. Preserve history format and original text of retained prompts
+   - For each group of duplicates, keep clearest, most complete version
+4. Keep history format and original text of remaining prompts

@@ -1,8 +1,8 @@
 ---
 name: my-code-review-instructions
 description: >-
-  When user requests code review, before committing, or before opening PR, run
-  independent Spec and Standards reviews. Only if user explicitly requests
+  When user requests code review, before committing, or before opening a PR,
+  run independent Spec and Standards reviews. Only if user explicitly requests
   fixes, coordinate approved fixes, verification, and manual review
 ---
 # Code Review
@@ -31,8 +31,8 @@ description: >-
    - If missing details affect review, ask user
 2. For each comparison, record base and head commits plus included staged,
    unstaged, and untracked changes
-   - Keep reviewers within agreed scope even if tools or skills default to
-     broader comparisons
+   - Even if tools or skills default to broader comparisons, keep reviewers
+     within agreed scope
 3. Start with 1 review group covering all changes in scope
    - For large changes, split by behavior
    - Trace each behavior through all affected layers and tests
@@ -43,13 +43,14 @@ description: >-
 
 ## Independent Reviews
 
-- Before committing or opening PR, run independent reviews
+- Before committing or opening a PR, run independent reviews
 - Review independent groups in parallel
   - If capacity is limited, run groups in batches
-  - Only if another group's result is needed, wait for it
+  - Only if another group's result is needed, wait for that result
 - For each group, use [Code Review](../code-review/SKILL.md) to run
   independent Spec and Standards reviews in parallel
-  - If sibling skill is missing, use `~/.agents/skills/code-review/SKILL.md`
+  - If `../code-review/SKILL.md` is missing, use
+    `~/.agents/skills/code-review/SKILL.md`
   - Start each reviewer in fresh context without previous conclusions
   - Provide scope, comparison, requirements, and applicable standards
   - Keep reviewers read-only
@@ -61,10 +62,12 @@ description: >-
 
 ## Review Order
 
-1. Check behavior against requirements, edge cases, regressions, backward
-   compatibility, and downstream effects
-2. Check security flaws, authorization, data integrity, transactions, retries,
-   partial failures, and concurrency
+1. Check behavior against requirements
+   - Check edge cases
+   - Check for regressions
+   - Check backward compatibility and downstream effects
+2. Check for security flaws and check authorization, data integrity,
+   transactions, retries, partial failures, and concurrency
 3. Check architecture, module boundaries, and abstraction leaks
 4. Check for duplication and unnecessary complexity
 5. Check conventions, naming, and comments
@@ -82,7 +85,8 @@ description: >-
   - If combined implementation is available and in scope, review interactions
     together
   - Otherwise, report compatibility risks and what remains unverified
-- Skip duplicate reviews except final review during [verification](#verification)
+- Except for final review during [verification](#verification), skip
+  duplicate reviews
 
 ## Findings
 
@@ -133,7 +137,7 @@ description: >-
 ## Manual Review
 
 1. After automated review passes or when user requests manual review, open
-   each group's latest diff in separate `tmux` window using `tuicr`
+   each group's latest diff in a separate `tmux` window using `tuicr`
 2. Verify each window shows intended files
 3. Give user window names, review order, and short checklist per group
 4. Pause until user finishes manual code review
@@ -167,10 +171,13 @@ description: >-
   - If `40% < remaining context <= 60%`, prepare handoff at next checkpoint
   - Above 60%, continue normally
 
-1. Record goal, mode, constraints, worktree, branch, comparisons, review
-   groups, completed steps, findings, decisions, accepted exceptions, fixes,
-   check results, blockers, temporary test paths, `tuicr` windows, pending
-   user input, and exact next action
+1. Prepare handoff
+   - Record goal, mode, and constraints
+   - Record worktree, branch, comparisons, and review groups
+   - Record completed steps, findings, decisions, accepted exceptions,
+     fixes, and check results
+   - Record temporary test paths and `tuicr` windows
+   - Record blockers, pending user input, and exact next action
    - Save long handoffs under `/tmp/` per `AGENTS.md`
 2. Start fresh Codex session in adjacent `tmux` window using same worktree
    - Pass short handoff or path to saved handoff as initial prompt

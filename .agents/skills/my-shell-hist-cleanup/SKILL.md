@@ -10,7 +10,7 @@ description: >-
 Clean up each shell's history separately
 
 1. Review entries using shell's syntax and history format
-   - Do not execute recorded commands
+   - Do not run recorded commands
    - Keep ambiguous entries, e.g., commands that may rely on aliases,
      functions, or currently unavailable tools
 2. Remove clearly mistyped or syntactically invalid commands
@@ -19,8 +19,8 @@ Clean up each shell's history separately
    - Do not infer abandonment from shared prefix alone
 4. Keep only newest entry for each remaining command
    - While comparing commands, ignore timestamps
-   - Ignore formatting differences only if they leave command behavior
-     unchanged in that shell
-5. Preserve each history file's format
-   - Keep original timestamps, order, and multiline formatting of retained
-     entries
+   - Only if formatting differences leave command behavior unchanged in
+     that shell, ignore those differences
+5. Keep each history file's format
+   - For remaining entries, keep original timestamps, order, and multiline
+     formatting

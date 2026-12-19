@@ -24,16 +24,16 @@ argument-hint:
 
 ## Title Scope
 
-- If scope from existing chat title in current directory fits most of chat
-  content, reuse it
+- If an existing chat title in current directory has a scope that fits most
+  of the target chat's content, reuse that title scope
 - Use singular terms
 - Capitalize only first word
   - Keep standard acronym capitalization
-- Skip `-ing` forms
+- Omit `-ing` forms
 
 ## Description
 
 - Summarize chat's main topic
 - Start with lowercase letter
-- Skip articles (`a`, `an`, `the`)
+- Omit articles (`a`, `an`, `the`)
 
