@@ -1,3 +1,5 @@
+# shellcheck shell=bash
+
 # Generated with `pnpm setup`
 export PNPM_HOME="/home/chin/.local/share/pnpm"
 case ":$PATH:" in

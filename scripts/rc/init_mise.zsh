@@ -1,3 +1,5 @@
+# shellcheck shell=bash
+
 command -v mise &>/dev/null &&
   eval "$(mise activate zsh)" &&
   eval "$(mise trust --all)"
