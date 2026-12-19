@@ -26,25 +26,28 @@
       "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-12-15T02:45:43.878Z",
       "pluginName": "mattpocock-skills",
+      "ref": "665a2d04a818b88e57e5f535f958794134857c25",
       "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-15T02:45:43.878Z"
+      "updatedAt": "2026-12-19T08:55:04.252Z"
     },
     "diagnosing-bugs": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.048Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
       "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.048Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
     },
     "grill-me": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "installedAt": "2026-07-13T06:21:34.261Z",
       "pluginName": "mattpocock-skills",
       "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
@@ -52,81 +55,100 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-09T16:11:42.303Z"
+      "updatedAt": "2026-12-19T08:55:09.933Z"
     },
     "grill-with-docs": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.036Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
       "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.036Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
     },
     "grilling": {
       "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
       "installedAt": "2026-07-13T06:26:00.610Z",
+      "pluginName": "mattpocock-skills",
+      "ref": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
       "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T16:11:13.012Z"
+      "updatedAt": "2026-12-19T08:55:13.114Z"
     },
     "handoff": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.046Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "44fecd2acde867438e5373f50921487af6313a83",
       "skillPath": "skills/productivity/handoff/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.046Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
     },
     "implement": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.043Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.043Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
+    },
+    "implement-spec": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "installedAt": "2026-12-19T08:56:51.721Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
+      "skillPath": "skills/engineering/implement-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-19T08:56:51.721Z"
     },
     "to-spec": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.041Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
       "skillPath": "skills/engineering/to-spec/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.041Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
     },
     "to-tickets": {
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-12-08T09:11:13.049Z",
       "pluginName": "mattpocock-skills",
+      "ref": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "skillFolderHash": "bf9012dd0781987ec693a52e3820f0dffc954824",
       "skillPath": "skills/engineering/to-tickets/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T09:11:13.049Z"
+      "updatedAt": "2026-12-19T08:55:07.769Z"
     },
     "use-modern-go": {
+      "commit": "155dc7ca10da5e1f6c841503086957b1b37f5815",
       "installedAt": "2026-10-09T15:58:05.949Z",
       "skillFolderHash": "fa7815e20c8ce17aa4adcec063a084c3b58feef8",
       "skillPath": "plugin/skills/use-modern-go/SKILL.md",
       "source": "JetBrains/go-modern-guidelines",
       "sourceType": "github",
       "sourceUrl": "https://github.com/JetBrains/go-modern-guidelines.git",
-      "updatedAt": "2026-10-09T15:58:05.949Z"
+      "updatedAt": "2026-12-19T08:55:15.469Z"
     }
   },
   "version": 3
