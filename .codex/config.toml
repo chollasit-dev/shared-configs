@@ -1,6 +1,6 @@
 #:schema https://developers.openai.com/codex/config-schema.json
 
-model_reasoning_effort = "high"
+model_reasoning_effort = "medium"
 approval_policy = "on-request"
 approvals_reviewer = "auto_review"
 sandbox_mode = "workspace-write"
@@ -8,6 +8,7 @@ sandbox_mode = "workspace-write"
 [tui]
 screen_reader_detection_done = true
 session_picker_view = "dense"
+sidebar_width_percent = 99
 
 [tui.model_availability_nux]
 "gpt-6.1-sol" = 4
@@ -20,3 +21,63 @@ trust_level = "trusted"
 
 [projects."/home/chin/dotfiles-arch"]
 trust_level = "trusted"
+[skills]
+config = [
+  { name = "code-review", enabled = false },
+  { name = "diagnosing-bugs", enabled = false },
+  { name = "grill-me", enabled = false },
+  { name = "grill-with-docs", enabled = false },
+  { name = "grilling", enabled = false },
+  { name = "handoff", enabled = false },
+  { name = "implement", enabled = false },
+  { name = "level11-code-checklist", enabled = false },
+  { name = "level11-conventions-backend", enabled = false },
+  { name = "level11-conventions-frontend", enabled = false },
+  { name = "level11-database", enabled = false },
+  { name = "level11-issue-bug", enabled = false },
+  { name = "level11-issue-feature", enabled = false },
+  { name = "level11-summarize", enabled = false },
+  { name = "my-code-checklist", enabled = false },
+  { name = "my-code-comment-conventions", enabled = false },
+  { name = "my-code-comment-conventions-ts", enabled = false },
+  { name = "my-code-conventions", enabled = false },
+  { name = "my-code-conventions-ts", enabled = false },
+  { name = "my-code-review-instructions", enabled = false },
+  { name = "my-correct-term", enabled = false },
+  { name = "my-dir-hist-cleanup", enabled = false },
+  { name = "my-git-commit", enabled = true },
+  { name = "my-grill", enabled = false },
+  { name = "my-issue-bug", enabled = false },
+  { name = "my-playwright-use", enabled = false },
+  { name = "my-prompt-hist-cleanup", enabled = false },
+  { name = "my-rename-chat-history", enabled = false },
+  { name = "my-reply-coding", enabled = false },
+  { name = "my-shell-hist-cleanup", enabled = false },
+  { name = "my-table-summary", enabled = false },
+  { name = "my-test-writing-guidelines", enabled = false },
+  { name = "my-test-writing-guidelines-go", enabled = false },
+  { name = "my-writing-style", enabled = false },
+  { name = "my-xlsx-style", enabled = false },
+  { name = "quick-model", enabled = false },
+  { name = "quick-reframe", enabled = false },
+  { name = "quick-reskill", enabled = false },
+  { name = "reframe", enabled = false },
+  { name = "to-spec", enabled = false },
+  { name = "to-tickets", enabled = false },
+  { name = "use-modern-go", enabled = false },
+]
+
+[plugins."google-contacts@openai-curated-remote"]
+enabled = false
+
+[plugins."google-drive@openai-curated-remote"]
+enabled = false
+
+[plugins."google-calendar@openai-curated-remote"]
+enabled = false
+
+[plugins."gmail@openai-curated-remote"]
+enabled = false
+
+[plugins."github@openai-curated-remote"]
+enabled = false

@@ -1,10 +1,12 @@
+# shellcheck shell=bash
+
 HISTORY_FILES=(
   "$HOME/.HISTFILE"
   "$HOME/.bash_history"
   "$HOME/.config/litecli/history"
   "$HOME/.local/share/nix/repl-history"
   "$HOME/.mongodb/mongosh/mongosh_repl_history"
-  "$HOME/.mongodb/mongosh/{*_log,*_history}"
+  # "$HOME/.mongodb/mongosh/"{*_log,*_history} # FIXME: Brace expansion does not get expanded at callsite
   "$HOME/.node_repl_history"
   "$HOME/.npm/_logs"
   "$HOME/.psql_history"

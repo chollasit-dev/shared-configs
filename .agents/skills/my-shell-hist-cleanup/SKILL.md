@@ -1,14 +1,26 @@
 ---
 name: my-shell-hist-cleanup
 description: >-
-  When user asks to clean up shell history, remove clearly mistyped or
-  syntactically invalid commands
+  When user asks to clean up shell history, remove clearly mistyped,
+  syntactically invalid, or clearly abandoned commands and keep newest
+  copy of each remaining command per shell
 ---
 # Shell History Cleanup
 
-- Do not execute history entries to check whether they work
-- Remove clearly mistyped or syntactically invalid commands from
-  shell history files, e.g., `~/.bash_history`, `~/.zsh_history`
-  - Keep ambiguous entries, e.g., commands that may rely on aliases,
-    functions, or currently unavailable tools
-- Preserve history format and multiline entries
+Clean up each shell's history separately
+
+1. Review entries using shell's syntax and history format
+   - Do not execute recorded commands
+   - Keep ambiguous entries, e.g., commands that may rely on aliases,
+     functions, or currently unavailable tools
+2. Remove clearly mistyped or syntactically invalid commands
+3. Only if nearby later entry clearly completes or corrects an abandoned
+   shorter entry, remove shorter entry and keep later entry
+   - Do not infer abandonment from shared prefix alone
+4. Keep only newest entry for each remaining command
+   - While comparing commands, ignore timestamps
+   - Ignore formatting differences only if they leave command behavior
+     unchanged in that shell
+5. Preserve each history file's format
+   - Keep original timestamps, order, and multiline formatting of retained
+     entries
