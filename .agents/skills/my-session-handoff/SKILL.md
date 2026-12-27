@@ -1,13 +1,17 @@
 ---
 name: my-session-handoff
 description: >-
-  Use to hand off ongoing work to a new Codex session in a neighboring
-  `tmux` window
+  Use to transfer ongoing work to a new Codex session in an adjacent
+  `tmux` window, with an optional focus for the next session
+arguments:
+  - focus
+argument-hint: "[<next-session-focus>]"
 ---
-# Resume work in a new Codex session
+# Session handoff
 
-1. Follow [Matt Pocock's session handoff process](~/.agents/skills/handoff/SKILL.md)
-2. In the same working directory, open a new `tmux` window next to current window
-3. In that window, run `codex --no-daemon`
-   - In initial prompt, provide absolute path to handoff document and ask
-     Codex to read it and continue work
+1. Create handoff document using [Matt Pocock's handoff process](~/.agents/skills/handoff/SKILL.md)
+   - If user supplies `focus`, tailor document to that focus
+2. Open a new `tmux` window next to the current window in the same working directory
+3. In the new window, run `codex --no-daemon`
+4. In the initial prompt, include the absolute path to the handoff document
+   and ask Codex to read it and continue work
