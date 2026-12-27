@@ -1,13 +1,14 @@
 ---
 name: my-grill
 description: >-
-  Use with `grilling` to estimate remaining questions and explain
-  existing behavior for feature variations
+  Use alongside `~/.agents/skills/grilling/SKILL.md` to estimate how many
+  questions remain and explain current behavior for variations within
+  existing feature groups
 ---
-# Explain current behavior and estimate remaining questions
+# Interview questions
 
-- Before first question, follow [Grilling](~/.agents/skills/grilling/SKILL.md)
-- If new feature is a variation within an existing feature group, inspect
-  how that group behaves
-  - With each question, explain relevant current behavior
-- After each question, show estimated number of questions left
+- Before asking the first question, follow [Grilling](~/.agents/skills/grilling/SKILL.md)
+- If proposed feature is a variation within an existing feature group,
+  inspect how that group behaves
+  - With each question, explain current behavior relevant to that decision
+- After each question, show estimated number of questions remaining
