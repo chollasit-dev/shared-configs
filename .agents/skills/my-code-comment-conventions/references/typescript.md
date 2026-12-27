@@ -25,12 +25,7 @@
   export function parseDuration(input: string): number { ... }
   ```
 
-- If tags are unnecessary, prefer 1 short summary line, e.g.,
-
-  ```ts
-  /** Convert ISO-8601 duration to milliseconds */
-  export function parseDuration(input: string): number { ... }
-  ```
+- If tags are unnecessary, prefer 1 short summary line
 
 ## Format lint ignore comments
 

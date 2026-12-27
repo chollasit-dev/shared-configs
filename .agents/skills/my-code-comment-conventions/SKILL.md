@@ -1,25 +1,27 @@
 ---
 name: my-code-comment-conventions
 description: >-
-  Use when writing code comments, including lint exceptions. For
-  TypeScript, decide which comments to omit and which declarations need JSDoc
+  Use when writing code comments, including lint ignore comments. For
+  TypeScript, decide when to comment, when to use JSDoc, and how to
+  format JSDoc and lint ignore comments
 ---
-# Explain implementation choices in code comments
+# Code comments
 
-- Follow [`my-write-instructions`](../my-write-instructions/SKILL.md)
-- Explain why code uses current approach
-- Omit reasons for replacing earlier code, discussion leading to decision,
-  and caller's concerns
-- In each lint ignore comment, give reason for ignoring check
+## Shared rules
 
-## Decide whether to comment in TypeScript
+- Follow [writing conventions](../my-write-instructions/SKILL.md)
+- Explain why code uses the current approach
+- Omit reasons for replacing previous code, discussion leading to the
+  decision, and caller's concerns
+- In each lint ignore comment, explain why each check is ignored
 
-- Apply shared rules first
-- Follow current best practices
+## TypeScript
+
+- Apply shared rules first, then follow current TypeScript best practices
   - If best practices conflict with these conventions, follow these conventions
-- If reason is clear without a comment, omit comment
-- Otherwise, explain reason, e.g., workaround, hidden constraint, subtle
-  invariant, or surprising behavior
+- If reason for current approach is clear from code, omit explanatory comment
+  - Otherwise, explain the reason
 - Only if a poorly named identifier cannot be renamed, explain what code does
-- Omit introductions about where or when comment applies
+- Omit introductions stating where or when a comment applies
 - Follow [TypeScript documentation and lint formats](references/typescript.md)
+  for JSDoc selection and formatting and for lint ignore comments
