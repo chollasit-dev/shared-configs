@@ -1,42 +1,44 @@
 ---
 name: my-write-instructions
 description: >-
-  Use when drafting or revising summaries or guidance, e.g., instructions,
-  guidelines, procedures, and checklists. For review alone, use this skill only
-  if explicitly requested.
+  Use to draft or revise summaries or guidance, including instructions,
+  guidelines, procedures, and checklists. For review alone, use only if
+  explicitly requested.
 ---
-# Draft and revise summaries and guidance
+# Summaries and guidance
 
-- Preserve what each statement means, who or what it covers, and how
-  strongly it applies
-  - If a convention conflicts with that goal, make the smallest necessary
+- Preserve each statement's meaning, scope, and strength
+  - If a convention conflicts with this rule, make the smallest necessary
     exception to that convention
 - Keep commands, identifiers, and interface labels exactly as written
 - Enclose commands, paths, and identifiers in backticks
 
-## Connect conditions to actions
+## Conditions and actions
 
-- Place each condition before its action
+- State each condition before its action
   - If context makes the condition clear, omit it
 - Distinguish conditions that determine whether to act from timing cues
   that specify when to act
 - Reserve `only` for restrictions that exclude alternatives
-- After any opening condition or timing phrase, start each instruction
-  with an action verb
-  - If that would alter meaning or strength, keep original phrasing,
-    e.g., `must`, `should`, `may`, or `can`
+- Start each instruction with an action verb after any opening condition
+  or timing phrase
+  - If this would change meaning or strength, keep original phrasing
 - Use the same verb for equivalent actions
 
-## Choose wording
+## Word choice
 
 - If choosing among similar terms, consult [Word List](references/word-list.md)
-  - If meaning, scope, or strength would change, keep original wording
+  - If a substitution would change meaning, scope, or strength, keep
+    original wording
 - If context makes the subject clear, omit explicit pronouns
 - Omit `a`, `an`, and `the`
-  - If removing an article would change meaning or reduce clarity, keep it
+  - If omitting an article would change meaning or reduce clarity, keep it
 
-## Organize and format text
+## Headings and formatting
 
+- Use concise Markdown headings
+  - Prefer standalone words or short noun phrases over sentences or
+    long phrases
 - Use bulleted lists by default
   - If order matters, number the items
 - Nest each exception under its rule
@@ -44,8 +46,8 @@ description: >-
 - Prefer numerals over spelled-out numbers
 - Introduce examples with `e.g.,`
 
-## Verify before returning text
+## Final verification
 
-- Verify that each statement preserves intended meaning, scope, and strength
+- Before returning text, verify that each statement preserves intended
+  meaning, scope, and strength
 - Verify that wording and formatting follow all applicable conventions
-
