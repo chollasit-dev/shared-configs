@@ -1,9 +1,10 @@
 ---
 name: level11-database
 description: >-
-  Use before every Level11 database operation, including read-only queries
-  and schema inspection
+  Use to verify table schemas before every Level11 database operation,
+  including read-only queries and schema inspection
 ---
-# Verify Level11 table schemas
+# Level11 schema verification
 
-- Verify table schemas against authoritative definitions in `table.sql`
+- Verify each relevant table's schema against its authoritative definition
+  in `table.sql`

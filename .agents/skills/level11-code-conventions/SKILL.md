@@ -1,20 +1,23 @@
 ---
 name: level11-code-conventions
 description: >-
-  Use when writing Level11 backend code for XLSX exports, UI errors,
-  or internal logs
+  Use when writing Level11 backend code that exports XLSX files, returns
+  UI errors, or writes internal logs
 ---
-# Place Level11 XLSX exports and format backend messages
+# Level11 backend conventions
 
-## Choose export location
+## XLSX exports
 
-- In report module, put XLSX export code in dedicated `*_excel.go` file
-- In all other modules, put XLSX export code inline in service function
+- In report module, place export code in a dedicated `*_excel.go` file
+- In all other modules, place export code inline in the service function
 
-## Match message format to audience
+## UI errors
 
-- For UI errors, use `<error>. Please <suggestion>`
-  - Separate sentences with periods instead of semicolons
-- For internal logs, use lowercase except for
-  - Third-party service or product names, e.g., Chrome, OpenTelemetry
-  - Scope labels, e.g., `Cache: <description>`
+- Use `<error>. Please <suggestion>`
+- Separate sentences with periods instead of semicolons
+
+## Internal logs
+
+- Use lowercase except for
+  - Third-party service or product names
+  - Scope labels, e.g., `Cache` in `Cache: <description>`
