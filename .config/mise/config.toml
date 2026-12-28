@@ -54,6 +54,7 @@ workmux = "latest"
 7zip = "latest"
 7z = "latest"
 "aqua:agavra/tuicr" = "latest"
+atuin = "latest"
 
 [env]
 MISE_COLOR_THEME = "catppuccin"
